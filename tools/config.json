@@ -1,0 +1,33 @@
+{
+ "n": 3732,
+ "name": "Sun & Daylight Clock & Angle Calculator",
+ "function": "works clock math for daylight cycles: decimal hour, hour- and minute-hand angles and the UTC hour from your own offset (no live clock)",
+ "palette": "#fb923c",
+ "layout": "dial",
+ "port": 37320,
+ "defaults": [
+  9.0,
+  30.0,
+  -3.0,
+  0.0
+ ],
+ "result": [
+  9.5,
+  285.0,
+  180.0,
+  12.5
+ ],
+ "inputs": [
+  "Hour (0-23, fixed demo: 9)",
+  "Minutes (0-59)",
+  "UTC offset (hours, east +)",
+  "Offset minutes"
+ ],
+ "outputs": [
+  "Decimal hour",
+  "Hour-hand angle (deg)",
+  "Minute-hand angle (deg)",
+  "UTC decimal hour"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"24\" fill=\"#fb923c\"/><path d=\"M60 10 V26 M60 94 V110 M10 60 H26 M94 60 H110 M24 24 L36 36 M84 84 L96 96 M96 24 L84 36 M36 84 L24 96\" stroke=\"#fb923c\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
